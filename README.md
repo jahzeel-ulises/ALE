@@ -7,7 +7,7 @@ ALE is a contrastive audio-text model designed to learn a shared embedding space
 The model follows a dual-encoder architecture. Audio inputs are transformed into log-mel spectrograms and encoded with an audio transformer, while text inputs are tokenized and encoded with a text transformer. Both representations are projected into the same embedding space and optimized using contrastive learning.
 
 <p align="center">
-  <img src="assets/aproach.png" alt="ALE architecture" width="700">
+  <img src="aproach.png" alt="ALE architecture" width="700">
 </p>
 
 ## Features
