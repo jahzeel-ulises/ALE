@@ -1,10 +1,10 @@
 import polars as pl
 import torch
 import numpy as np
-from TAP import tokenize
-from TAP import log_mel_spectrogram, pad_or_trim
-from TAP import AudioEncoder
-from TAP import TextEncoder
+from ALE import tokenize
+from ALE import log_mel_spectrogram, pad_or_trim
+from ALE import AudioEncoder
+from ALE import TextEncoder
 import numpy as np
 import pandas as pd
 from sklearn.metrics.pairwise import cosine_similarity
