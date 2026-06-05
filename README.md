@@ -69,14 +69,14 @@ ffmpeg -version
 
 ## Pretrained Model
 
-If the pretrained model is included with Git LFS, make sure Git LFS is installed before cloning or pulling the repository:
+The pretrained model is included with Git LFS, make sure Git LFS is installed before cloning or pulling the repository:
 
 ```bash
 git lfs install
 git lfs pull
 ```
 
-The pretrained model can be placed under:
+The pretrained model is placed under:
 
 ```text
 pretrained_models/
